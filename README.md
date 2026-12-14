@@ -7,7 +7,7 @@
 
 <!-- HOURLY_STATUS_START -->
 <p align="center">
-  <sub>🦉 <b>05h BRT</b> • Late-night tinkering &amp; async mode</sub>
+  <sub>🌙 <b>21h BRT</b> • Evening lab &amp; problem-solving session</sub>
 </p>
 <!-- HOURLY_STATUS_END -->
 
