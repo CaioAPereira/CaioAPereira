@@ -7,7 +7,7 @@
 
 <!-- HOURLY_STATUS_START -->
 <p align="center">
-  <sub>🌙 <b>20h BRT</b> • Evening lab &amp; problem-solving session</sub>
+  <sub>🦉 <b>02h BRT</b> • Late-night tinkering &amp; async mode</sub>
 </p>
 <!-- HOURLY_STATUS_END -->
 
@@ -43,7 +43,7 @@
 
 <!-- YEAR_STATS_START -->
 <p align="center">
-  <sub>📅 <b>2026 Activity</b> • <b>1043</b> contributions • <b>7</b> active own repos • Latest touched: <code>CaioAPereira</code></sub>
+  <sub>📅 <b>2026 Activity</b> • <b>1045</b> contributions • <b>7</b> active own repos • Latest touched: <code>CaioAPereira</code></sub>
 </p>
 <!-- YEAR_STATS_END -->
 
