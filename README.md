@@ -7,7 +7,7 @@
 
 <!-- HOURLY_STATUS_START -->
 <p align="center">
-  <sub>🦉 <b>04h BRT</b> • Late-night tinkering &amp; async mode</sub>
+  <sub>💻 <b>14h BRT</b> • Afternoon build mode — containers, infrastructure &amp; code</sub>
 </p>
 <!-- HOURLY_STATUS_END -->
 
@@ -43,7 +43,7 @@
 
 <!-- YEAR_STATS_START -->
 <p align="center">
-  <sub>📅 <b>2026 Activity</b> • <b>1250</b> contributions • <b>7</b> active own repos • Latest touched: <code>CaioAPereira</code></sub>
+  <sub>📅 <b>2026 Activity</b> • <b>1271</b> contributions • <b>7</b> active own repos • Latest touched: <code>CaioAPereira</code></sub>
 </p>
 <!-- YEAR_STATS_END -->
 
