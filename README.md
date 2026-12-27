@@ -7,7 +7,7 @@
 
 <!-- HOURLY_STATUS_START -->
 <p align="center">
-  <sub>💻 <b>12h BRT</b> • Afternoon build mode — containers, infrastructure &amp; code</sub>
+  <sub>💻 <b>17h BRT</b> • Afternoon build mode — containers, infrastructure &amp; code</sub>
 </p>
 <!-- HOURLY_STATUS_END -->
 
