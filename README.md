@@ -7,7 +7,7 @@
 
 <!-- HOURLY_STATUS_START -->
 <p align="center">
-  <sub>💻 <b>13h BRT</b> • Afternoon build mode — containers, infrastructure &amp; code</sub>
+  <sub>🌙 <b>19h BRT</b> • Evening lab &amp; problem-solving session</sub>
 </p>
 <!-- HOURLY_STATUS_END -->
 
